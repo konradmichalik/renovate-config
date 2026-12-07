@@ -59,12 +59,15 @@
 	  ]
 	},
 	{
-	  "groupName": "Rector packages",
-	  "description": "Group Rector packages",
+	  "groupName": "Rector and PHPStan",
+	  "description": "Group Rector with PHPStan and its extensions, since Rector releases require a matching PHPStan version",
 	  "matchDatasources": [
 		"packagist"
 	  ],
 	  "matchPackageNames": [
+		"phpstan/phpstan",
+		"//phpstan-/",
+		"phpstan/extension-installer",
 		"rector/**",
 		"ssch/typo3-rector"
 	  ]

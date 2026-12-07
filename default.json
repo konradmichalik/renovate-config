@@ -20,7 +20,9 @@
 "commitBodyTable": true,
 "composerIgnorePlatformReqs": null,
 "configMigration": true,
-"dependencyDashboardOSVVulnerabilitySummary": "unresolved",
+"dependencyDashboard": {
+	"osvVulnerabilitySummary": "unresolved"
+},
 "osvVulnerabilityAlerts": true,
 "lockFileMaintenance": {
 	"enabled": true,
